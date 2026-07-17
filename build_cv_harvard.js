@@ -208,6 +208,17 @@ const doc = new Document({
         new Paragraph({
           spacing: { after: 40 },
           children: [
+            new TextRun({ text: "APIs & Marketing Digital: ", bold: true, font: FONT, size: BODY_SIZE }),
+            new TextRun({
+              text: "API de WhatsApp Business (básico), API de Instagram/Meta (básico), Meta Marketing API para landing pages (básico)",
+              font: FONT,
+              size: BODY_SIZE,
+            }),
+          ],
+        }),
+        new Paragraph({
+          spacing: { after: 40 },
+          children: [
             new TextRun({ text: "Infraestructura: ", bold: true, font: FONT, size: BODY_SIZE }),
             new TextRun({
               text: "administración de servidores VPS (intermedio), configuración de dominios y correo corporativo (intermedio)",
