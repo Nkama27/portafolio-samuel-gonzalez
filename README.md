@@ -2,7 +2,7 @@
 
 Sitio de portafolio personal: HTML, CSS y JavaScript puros (sin frameworks ni build step), con modo oscuro, animaciones al hacer scroll y diseño responsive.
 
-**En vivo:** (se agrega el link de GitHub Pages al desplegar)
+**En vivo:** https://nkama27.github.io/portafolio-samuel-gonzalez/
 
 ## Estructura
 
