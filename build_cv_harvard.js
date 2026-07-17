@@ -206,7 +206,7 @@ const doc = new Document({
           ],
         }),
         new Paragraph({
-          spacing: { after: 0 },
+          spacing: { after: 40 },
           children: [
             new TextRun({ text: "Infraestructura: ", bold: true, font: FONT, size: BODY_SIZE }),
             new TextRun({
@@ -214,6 +214,20 @@ const doc = new Document({
               font: FONT,
               size: BODY_SIZE,
             }),
+          ],
+        }),
+        new Paragraph({
+          spacing: { after: 40 },
+          children: [
+            new TextRun({ text: "Idiomas: ", bold: true, font: FONT, size: BODY_SIZE }),
+            new TextRun({ text: "Español (nativo), Inglés (B1)", font: FONT, size: BODY_SIZE }),
+          ],
+        }),
+        new Paragraph({
+          spacing: { after: 0 },
+          children: [
+            new TextRun({ text: "Habilidades blandas: ", bold: true, font: FONT, size: BODY_SIZE }),
+            new TextRun({ text: "trabajo en equipo, atención y trato con clientes", font: FONT, size: BODY_SIZE }),
           ],
         }),
       ],
