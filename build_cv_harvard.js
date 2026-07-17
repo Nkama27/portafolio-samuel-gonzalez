@@ -145,6 +145,9 @@ const doc = new Document({
         bullet(
           "Configuré y desplegué la aplicación en un servidor VPS, incluyendo acceso seguro por SSH, automatización del proceso de despliegue y configuración de correo corporativo sobre un dominio propio."
         ),
+        bullet(
+          "Apoyé en la creación de chatbots con n8n e integración de APIs externas para los productos de automatización de ScableFlow."
+        ),
 
         // ---------- Projects ----------
         sectionHeading("Proyectos"),
@@ -189,6 +192,17 @@ const doc = new Document({
           children: [
             new TextRun({ text: "Herramientas: ", bold: true, font: FONT, size: BODY_SIZE }),
             new TextRun({ text: "Git", font: FONT, size: BODY_SIZE }),
+          ],
+        }),
+        new Paragraph({
+          spacing: { after: 40 },
+          children: [
+            new TextRun({ text: "Automatización: ", bold: true, font: FONT, size: BODY_SIZE }),
+            new TextRun({
+              text: "n8n para chatbots y flujos (básico), integración de APIs (básico)",
+              font: FONT,
+              size: BODY_SIZE,
+            }),
           ],
         }),
         new Paragraph({
