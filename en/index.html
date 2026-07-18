@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Samuel Gonzalez · Computer Engineer</title>
+<meta name="description" content="Portfolio of Samuel Gonzalez, Computer Engineer (degree in progress). Full-stack development, Python automation, and infrastructure." />
+<link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#top" class="navbar__brand">SG<span class="dot">.</span></a>
+      <nav class="navbar__links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="navbar__actions">
+        <div class="lang-switcher" id="langSwitcher">
+          <button id="langToggle" class="lang-btn" type="button" aria-label="Change language" aria-expanded="false" aria-haspopup="true">
+            <svg class="lang-flag" viewBox="0 0 60 40" aria-hidden="true">
+              <rect width="60" height="40" fill="#fff"></rect>
+              <rect y="0" width="60" height="3.08" fill="#B22234"></rect>
+              <rect y="6.15" width="60" height="3.08" fill="#B22234"></rect>
+              <rect y="12.31" width="60" height="3.08" fill="#B22234"></rect>
+              <rect y="18.46" width="60" height="3.08" fill="#B22234"></rect>
+              <rect y="24.62" width="60" height="3.08" fill="#B22234"></rect>
+              <rect y="30.77" width="60" height="3.08" fill="#B22234"></rect>
+              <rect y="36.92" width="60" height="3.08" fill="#B22234"></rect>
+              <rect width="26" height="21.54" fill="#3C3B6E"></rect>
+            </svg>
+            <span>English</span>
+            <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M6 9l6 6 6-6"></path>
+            </svg>
+          </button>
+          <div class="lang-menu" role="menu">
+            <p class="lang-menu__label">Language</p>
+            <a href="../" class="lang-option" role="menuitem">
+              <svg class="lang-flag" viewBox="0 0 60 40" aria-hidden="true">
+                <rect width="60" height="40" fill="#AA151B"></rect>
+                <rect y="10" width="60" height="20" fill="#F1BF00"></rect>
+              </svg>
+              <span class="lang-option__text"><strong>Español</strong><small>Colombia</small></span>
+            </a>
+            <a href="./" class="lang-option lang-option--active" role="menuitem">
+              <svg class="lang-flag" viewBox="0 0 60 40" aria-hidden="true">
+                <rect width="60" height="40" fill="#fff"></rect>
+                <rect y="0" width="60" height="3.08" fill="#B22234"></rect>
+                <rect y="6.15" width="60" height="3.08" fill="#B22234"></rect>
+                <rect y="12.31" width="60" height="3.08" fill="#B22234"></rect>
+                <rect y="18.46" width="60" height="3.08" fill="#B22234"></rect>
+                <rect y="24.62" width="60" height="3.08" fill="#B22234"></rect>
+                <rect y="30.77" width="60" height="3.08" fill="#B22234"></rect>
+                <rect y="36.92" width="60" height="3.08" fill="#B22234"></rect>
+                <rect width="26" height="21.54" fill="#3C3B6E"></rect>
+              </svg>
+              <span class="lang-option__text"><strong>English</strong><small>United States</small></span>
+              <svg class="lang-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle theme">
+          <svg id="iconSun" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg id="iconMoon" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button id="menuToggle" class="icon-btn nav-burger" type="button" aria-label="Open menu">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="top" class="hero container">
+      <p class="reveal eyebrow">👋 Hi, I'm</p>
+      <h1 class="reveal hero__title">Samuel Gonzalez</h1>
+      <h2 class="reveal hero__subtitle">
+        Computer Engineer <span class="badge-inline">degree in progress</span>
+      </h2>
+      <p class="reveal hero__desc">
+        Full-stack developer focused on <strong>Next.js</strong> and <strong>React</strong>,
+        process automation with <strong>Python</strong>, data modeling with
+        <strong>SQL</strong> and <strong>Prisma</strong>, and hands-on experience managing
+        <strong>VPS</strong> servers — from deployments to corporate email on a custom domain.
+      </p>
+      <div class="reveal hero__cta">
+        <a href="#projects" class="btn btn--primary">View projects</a>
+        <a href="https://raw.githubusercontent.com/Nkama27/portafolio-samuel-gonzalez/master/CV_Samuel_Gonzalez_Harvard_EN.docx" class="btn btn--ghost">Download resume</a>
+        <a href="#contact" class="btn btn--ghost">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <p class="reveal section-label">About me</p>
+      <h2 class="reveal section-title">An engineer who likes things to run on their own</h2>
+      <p class="reveal section-text">
+        I'm finishing my Computer Engineering degree at Universidad Autónoma de Nariño
+        (Villavicencio campus) and pairing the theory with real development experience: web
+        applications with React and Next.js, relational databases with SQL and Prisma, and Python
+        scripts to automate repetitive tasks like backups. I also get involved with the
+        infrastructure side — setting up and managing a VPS, deploying applications, and getting
+        corporate email working on a custom domain — because I believe a good developer should
+        understand the whole path, from code to server.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container">
+      <p class="reveal section-label">Skills</p>
+      <h2 class="reveal section-title">What I work with</h2>
+
+      <div class="skills-grid">
+        <div class="reveal skill-card">
+          <h3>Frontend</h3>
+          <ul class="skill-list">
+            <li><span>React</span><span class="level level--basico">Basic</span></li>
+            <li><span>Next.js</span><span class="level level--basico">Basic</span></li>
+          </ul>
+        </div>
+
+        <div class="reveal skill-card">
+          <h3>Backend &amp; Data</h3>
+          <ul class="skill-list">
+            <li><span>Java</span><span class="level level--basico">Basic</span></li>
+            <li><span>SQL</span><span class="level level--basico">Basic</span></li>
+            <li><span>Prisma ORM</span><span class="level level--basico">Basic</span></li>
+          </ul>
+        </div>
+
+        <div class="reveal skill-card">
+          <h3>Automation</h3>
+          <ul class="skill-list">
+            <li><span>Python</span><span class="level level--intermedio">Intermediate</span></li>
+            <li><span>Automated backups</span><span class="level level--intermedio">Intermediate</span></li>
+            <li><span>n8n (chatbots &amp; workflows)</span><span class="level level--basico">Basic</span></li>
+            <li><span>API integration</span><span class="level level--basico">Basic</span></li>
+          </ul>
+        </div>
+
+        <div class="reveal skill-card">
+          <h3>APIs &amp; Digital Marketing</h3>
+          <ul class="skill-list">
+            <li><span>WhatsApp Business API</span><span class="level level--basico">Basic</span></li>
+            <li><span>Instagram API (Meta)</span><span class="level level--basico">Basic</span></li>
+            <li><span>Meta Marketing API (landing pages)</span><span class="level level--basico">Basic</span></li>
+          </ul>
+        </div>
+
+        <div class="reveal skill-card">
+          <h3>Infrastructure &amp; Tools</h3>
+          <ul class="skill-list">
+            <li><span>Git</span><span class="level level--basico">Basic</span></li>
+            <li><span>VPS administration</span><span class="level level--intermedio">Intermediate</span></li>
+            <li><span>Domains &amp; corporate email</span><span class="level level--intermedio">Intermediate</span></li>
+          </ul>
+        </div>
+
+        <div class="reveal skill-card">
+          <h3>Languages</h3>
+          <ul class="skill-list">
+            <li><span>Spanish</span><span class="level level--intermedio">Native</span></li>
+            <li><span>English</span><span class="level level--intermedio">B1</span></li>
+          </ul>
+        </div>
+
+        <div class="reveal skill-card">
+          <h3>Soft Skills</h3>
+          <ul class="skill-list">
+            <li><span>Teamwork</span></li>
+            <li><span>Customer care &amp; client handling</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="reveal skills-note">
+        Note: these levels are an honest self-assessment, not a percentage — they reflect how much
+        I've actually used each tool in real projects, not a certification exam.
+      </p>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section container">
+      <p class="reveal section-label">Experience</p>
+      <h2 class="reveal section-title">Where I've worked</h2>
+
+      <div class="timeline">
+        <div class="reveal timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-head">
+              <h3>Professional Intern</h3>
+              <span class="timeline-period">Suditec · Villavicencio · Mar 16 – May 28, 2026</span>
+            </div>
+            <p class="timeline-company">Telecommunications company</p>
+            <ul class="timeline-list">
+              <li>Fiber optic laying and installation.</li>
+              <li>Structured UTP cabling and electronic connections.</li>
+              <li>Network equipment and router configuration.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="reveal timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-head">
+              <h3>Developer &amp; Sales/Client Testing Engineer</h3>
+              <span class="timeline-period">Sediam · Feb 18 – Dec 25, 2024 (10 months)</span>
+            </div>
+            <p class="timeline-company">Software development company — creator of ScableFlow</p>
+            <ul class="timeline-list">
+              <li>Responsible for presenting and discussing project scope directly with clients, acting as a bridge between the technical team and the sales side.</li>
+              <li>Full-stack development for ScableFlow with Next.js and React, including a multi-step scheduling form and an admin leads dashboard.</li>
+              <li>Data modeling and queries in PostgreSQL/SQL for leads, demo requests, and site content.</li>
+              <li>Configured and deployed the application on a VPS: SSH access with a deploy key, deployment process automation, and corporate email setup (<code>info@scableflow.com</code>) on a custom domain.</li>
+              <li>Helped build chatbots with n8n and integrate external APIs for the automation products ScableFlow offers its clients.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <p class="reveal section-label">Projects</p>
+      <h2 class="reveal section-title">Some things I've built</h2>
+
+      <div class="projects-grid">
+        <article class="reveal project-card">
+          <div class="project-card__top">
+            <span class="project-tag">Full-stack</span>
+          </div>
+          <h3>ScableFlow</h3>
+          <p>
+            Automation and artificial intelligence platform. I worked on the site (Next.js + React),
+            the demo scheduling form with real-time availability, the admin leads dashboard, and the
+            deployment on our own VPS.
+          </p>
+          <div class="project-stack">
+            <span>Next.js</span><span>React</span><span>Prisma</span><span>PostgreSQL</span><span>VPS</span>
+          </div>
+          <a href="https://scableflow.com" target="_blank" rel="noopener" class="project-link">View live site →</a>
+        </article>
+
+        <article class="reveal project-card">
+          <div class="project-card__top">
+            <span class="project-tag">Automation</span>
+          </div>
+          <h3>Automated Backups with Python</h3>
+          <p>
+            Python tool that compresses and backs up folders into a timestamped .zip, with automatic
+            retention of old backups, logging, and a graphical interface (Tkinter) in addition to the
+            command line for scheduling with Task Scheduler / cron.
+          </p>
+          <div class="project-stack">
+            <span>Python</span><span>Tkinter</span><span>Automation</span><span>Task Scheduler</span>
+          </div>
+          <a href="https://github.com/Nkama27/backup-automatico" target="_blank" rel="noopener" class="project-link">View code on GitHub →</a>
+        </article>
+
+        <article class="reveal project-card">
+          <div class="project-card__top">
+            <span class="project-tag">Automation</span>
+          </div>
+          <h3>Web Scraper</h3>
+          <p>
+            Python scraper that extracts titles or full articles (title, date, summary) from a
+            webpage and exports them to CSV, with a graphical interface (Tkinter) in addition to the
+            command line.
+          </p>
+          <div class="project-stack">
+            <span>Python</span><span>BeautifulSoup</span><span>Tkinter</span><span>CSV</span>
+          </div>
+          <a href="https://github.com/Nkama27/web-scraper-python" target="_blank" rel="noopener" class="project-link">View code on GitHub →</a>
+        </article>
+
+        <article class="reveal project-card">
+          <div class="project-card__top">
+            <span class="project-tag">Infrastructure</span>
+          </div>
+          <h3>VPS Setup &amp; Deployment</h3>
+          <p>
+            Setting up a VPS server from scratch: secure SSH access, custom domain, DNS records for
+            corporate email, and a repeatable deployment flow to ship code changes to production
+            without manual steps.
+          </p>
+          <div class="project-stack">
+            <span>Linux</span><span>SSH</span><span>DNS</span><span>Corporate email</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container contact">
+      <p class="reveal section-label">Contact</p>
+      <h2 class="reveal section-title">Let's talk</h2>
+      <p class="reveal section-text">
+        I'm open to opportunities as a full-stack developer or roles that combine development and
+        infrastructure. Reach me through any of these channels.
+      </p>
+      <p class="reveal section-text" style="margin-top: -8px; font-size: 0.92rem;">📍 Bogotá, Colombia · 📱 +57 320 476 2393</p>
+      <div class="reveal contact-links">
+        <a href="mailto:samuel.gonz1210@gmail.com" class="btn btn--primary">samuel.gonz1210@gmail.com</a>
+        <a href="tel:+573204762393" class="btn btn--ghost">+57 320 476 2393</a>
+        <a href="https://github.com/Nkama27" target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
+        <a href="#" class="btn btn--ghost" data-placeholder="linkedin">LinkedIn (add your link)</a>
+        <a href="https://raw.githubusercontent.com/Nkama27/portafolio-samuel-gonzalez/master/CV_Samuel_Gonzalez_Harvard_EN.docx" class="btn btn--ghost">Download resume (Word)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Samuel Gonzalez.</p>
+      <button id="backToTop" class="icon-btn" type="button" aria-label="Back to top">↑</button>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

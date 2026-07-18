@@ -58,6 +58,29 @@
     });
   });
 
+  // ---- Language switcher ----
+  var langSwitcher = document.getElementById("langSwitcher");
+  if (langSwitcher) {
+    var langToggle = document.getElementById("langToggle");
+    langToggle.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var isOpen = langSwitcher.classList.toggle("is-open");
+      langToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+    document.addEventListener("click", function (e) {
+      if (!langSwitcher.contains(e.target)) {
+        langSwitcher.classList.remove("is-open");
+        langToggle.setAttribute("aria-expanded", "false");
+      }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        langSwitcher.classList.remove("is-open");
+        langToggle.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
   // ---- Reveal-on-scroll ----
   var revealEls = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {

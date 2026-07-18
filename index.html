@@ -22,6 +22,45 @@
         <a href="#contacto">Contacto</a>
       </nav>
       <div class="navbar__actions">
+        <div class="lang-switcher" id="langSwitcher">
+          <button id="langToggle" class="lang-btn" type="button" aria-label="Cambiar idioma" aria-expanded="false" aria-haspopup="true">
+            <svg class="lang-flag" viewBox="0 0 60 40" aria-hidden="true">
+              <rect width="60" height="40" fill="#AA151B"></rect>
+              <rect y="10" width="60" height="20" fill="#F1BF00"></rect>
+            </svg>
+            <span>Español</span>
+            <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M6 9l6 6 6-6"></path>
+            </svg>
+          </button>
+          <div class="lang-menu" role="menu">
+            <p class="lang-menu__label">Idioma</p>
+            <a href="./" class="lang-option lang-option--active" role="menuitem">
+              <svg class="lang-flag" viewBox="0 0 60 40" aria-hidden="true">
+                <rect width="60" height="40" fill="#AA151B"></rect>
+                <rect y="10" width="60" height="20" fill="#F1BF00"></rect>
+              </svg>
+              <span class="lang-option__text"><strong>Español</strong><small>Colombia</small></span>
+              <svg class="lang-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5"></path>
+              </svg>
+            </a>
+            <a href="en/" class="lang-option" role="menuitem">
+              <svg class="lang-flag" viewBox="0 0 60 40" aria-hidden="true">
+                <rect width="60" height="40" fill="#fff"></rect>
+                <rect y="0" width="60" height="3.08" fill="#B22234"></rect>
+                <rect y="6.15" width="60" height="3.08" fill="#B22234"></rect>
+                <rect y="12.31" width="60" height="3.08" fill="#B22234"></rect>
+                <rect y="18.46" width="60" height="3.08" fill="#B22234"></rect>
+                <rect y="24.62" width="60" height="3.08" fill="#B22234"></rect>
+                <rect y="30.77" width="60" height="3.08" fill="#B22234"></rect>
+                <rect y="36.92" width="60" height="3.08" fill="#B22234"></rect>
+                <rect width="26" height="21.54" fill="#3C3B6E"></rect>
+              </svg>
+              <span class="lang-option__text"><strong>English</strong><small>United States</small></span>
+            </a>
+          </div>
+        </div>
         <button id="themeToggle" class="icon-btn" type="button" aria-label="Cambiar tema">
           <svg id="iconSun" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <circle cx="12" cy="12" r="4"></circle>
